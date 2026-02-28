@@ -1,0 +1,288 @@
+[28-Feb-2026 01:42:40 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 Erreur de syntaxe près de ''5'' à la ligne 6 in C:\wamp64\www\kKABORE_Services\config\functions.php:110
+Stack trace:
+#0 C:\wamp64\www\kKABORE_Services\config\functions.php(110): PDOStatement->execute(Array)
+#1 C:\wamp64\www\kKABORE_Services\admin\dashboard.php(12): getUserNotifications(3, 5)
+#2 {main}
+  thrown in C:\wamp64\www\kKABORE_Services\config\functions.php on line 110
+[28-Feb-2026 01:42:42 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 Erreur de syntaxe près de ''5'' à la ligne 6 in C:\wamp64\www\kKABORE_Services\config\functions.php:110
+Stack trace:
+#0 C:\wamp64\www\kKABORE_Services\config\functions.php(110): PDOStatement->execute(Array)
+#1 C:\wamp64\www\kKABORE_Services\admin\dashboard.php(12): getUserNotifications(3, 5)
+#2 {main}
+  thrown in C:\wamp64\www\kKABORE_Services\config\functions.php on line 110
+[28-Feb-2026 01:42:46 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 Erreur de syntaxe près de ''5'' à la ligne 6 in C:\wamp64\www\kKABORE_Services\config\functions.php:110
+Stack trace:
+#0 C:\wamp64\www\kKABORE_Services\config\functions.php(110): PDOStatement->execute(Array)
+#1 C:\wamp64\www\kKABORE_Services\admin\dashboard.php(12): getUserNotifications(3, 5)
+#2 {main}
+  thrown in C:\wamp64\www\kKABORE_Services\config\functions.php on line 110
+[28-Feb-2026 01:42:50 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 Erreur de syntaxe près de ''5'' à la ligne 6 in C:\wamp64\www\kKABORE_Services\config\functions.php:110
+Stack trace:
+#0 C:\wamp64\www\kKABORE_Services\config\functions.php(110): PDOStatement->execute(Array)
+#1 C:\wamp64\www\kKABORE_Services\admin\dashboard.php(12): getUserNotifications(3, 5)
+#2 {main}
+  thrown in C:\wamp64\www\kKABORE_Services\config\functions.php on line 110
+[28-Feb-2026 01:43:18 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 Erreur de syntaxe près de ''5'' à la ligne 6 in C:\wamp64\www\kKABORE_Services\config\functions.php:110
+Stack trace:
+#0 C:\wamp64\www\kKABORE_Services\config\functions.php(110): PDOStatement->execute(Array)
+#1 C:\wamp64\www\kKABORE_Services\admin\dashboard.php(12): getUserNotifications(3, 5)
+#2 {main}
+  thrown in C:\wamp64\www\kKABORE_Services\config\functions.php on line 110
+[28-Feb-2026 01:43:22 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 Erreur de syntaxe près de ''5'' à la ligne 6 in C:\wamp64\www\kKABORE_Services\config\functions.php:110
+Stack trace:
+#0 C:\wamp64\www\kKABORE_Services\config\functions.php(110): PDOStatement->execute(Array)
+#1 C:\wamp64\www\kKABORE_Services\admin\dashboard.php(12): getUserNotifications(3, 5)
+#2 {main}
+  thrown in C:\wamp64\www\kKABORE_Services\config\functions.php on line 110
+[28-Feb-2026 01:43:42 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 Erreur de syntaxe près de ''5'' à la ligne 6 in C:\wamp64\www\kKABORE_Services\config\functions.php:110
+Stack trace:
+#0 C:\wamp64\www\kKABORE_Services\config\functions.php(110): PDOStatement->execute(Array)
+#1 C:\wamp64\www\kKABORE_Services\admin\dashboard.php(12): getUserNotifications(3, 5)
+#2 {main}
+  thrown in C:\wamp64\www\kKABORE_Services\config\functions.php on line 110
+[28-Feb-2026 01:44:13 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 Erreur de syntaxe près de ''5'' à la ligne 6 in C:\wamp64\www\kKABORE_Services\config\functions.php:110
+Stack trace:
+#0 C:\wamp64\www\kKABORE_Services\config\functions.php(110): PDOStatement->execute(Array)
+#1 C:\wamp64\www\kKABORE_Services\admin\dashboard.php(12): getUserNotifications(3, 5)
+#2 {main}
+  thrown in C:\wamp64\www\kKABORE_Services\config\functions.php on line 110
+[28-Feb-2026 01:44:17 UTC] PHP Warning:  Trying to access array offset on false in C:\wamp64\www\kKABORE_Services\utilisateur\profil.php on line 101
+[28-Feb-2026 01:44:17 UTC] PHP Stack trace:
+[28-Feb-2026 01:44:17 UTC] PHP   1. {main}() C:\wamp64\www\kKABORE_Services\utilisateur\profil.php:0
+[28-Feb-2026 01:44:17 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\wamp64\www\kKABORE_Services\utilisateur\profil.php on line 101
+[28-Feb-2026 01:44:17 UTC] PHP Stack trace:
+[28-Feb-2026 01:44:17 UTC] PHP   1. {main}() C:\wamp64\www\kKABORE_Services\utilisateur\profil.php:0
+[28-Feb-2026 01:44:17 UTC] PHP   2. htmlspecialchars($string = NULL) C:\wamp64\www\kKABORE_Services\utilisateur\profil.php:101
+[28-Feb-2026 01:44:17 UTC] PHP Warning:  Trying to access array offset on false in C:\wamp64\www\kKABORE_Services\utilisateur\profil.php on line 105
+[28-Feb-2026 01:44:17 UTC] PHP Stack trace:
+[28-Feb-2026 01:44:17 UTC] PHP   1. {main}() C:\wamp64\www\kKABORE_Services\utilisateur\profil.php:0
+[28-Feb-2026 01:44:17 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\wamp64\www\kKABORE_Services\utilisateur\profil.php on line 105
+[28-Feb-2026 01:44:17 UTC] PHP Stack trace:
+[28-Feb-2026 01:44:17 UTC] PHP   1. {main}() C:\wamp64\www\kKABORE_Services\utilisateur\profil.php:0
+[28-Feb-2026 01:44:17 UTC] PHP   2. htmlspecialchars($string = NULL) C:\wamp64\www\kKABORE_Services\utilisateur\profil.php:105
+[28-Feb-2026 01:44:17 UTC] PHP Warning:  Trying to access array offset on false in C:\wamp64\www\kKABORE_Services\utilisateur\profil.php on line 141
+[28-Feb-2026 01:44:17 UTC] PHP Stack trace:
+[28-Feb-2026 01:44:17 UTC] PHP   1. {main}() C:\wamp64\www\kKABORE_Services\utilisateur\profil.php:0
+[28-Feb-2026 01:44:17 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\wamp64\www\kKABORE_Services\utilisateur\profil.php on line 141
+[28-Feb-2026 01:44:17 UTC] PHP Stack trace:
+[28-Feb-2026 01:44:17 UTC] PHP   1. {main}() C:\wamp64\www\kKABORE_Services\utilisateur\profil.php:0
+[28-Feb-2026 01:44:17 UTC] PHP   2. htmlspecialchars($string = NULL) C:\wamp64\www\kKABORE_Services\utilisateur\profil.php:141
+[28-Feb-2026 01:44:17 UTC] PHP Warning:  Trying to access array offset on false in C:\wamp64\www\kKABORE_Services\utilisateur\profil.php on line 145
+[28-Feb-2026 01:44:17 UTC] PHP Stack trace:
+[28-Feb-2026 01:44:17 UTC] PHP   1. {main}() C:\wamp64\www\kKABORE_Services\utilisateur\profil.php:0
+[28-Feb-2026 01:44:17 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\wamp64\www\kKABORE_Services\utilisateur\profil.php on line 145
+[28-Feb-2026 01:44:17 UTC] PHP Stack trace:
+[28-Feb-2026 01:44:17 UTC] PHP   1. {main}() C:\wamp64\www\kKABORE_Services\utilisateur\profil.php:0
+[28-Feb-2026 01:44:17 UTC] PHP   2. htmlspecialchars($string = NULL) C:\wamp64\www\kKABORE_Services\utilisateur\profil.php:145
+[28-Feb-2026 01:44:17 UTC] PHP Warning:  Trying to access array offset on false in C:\wamp64\www\kKABORE_Services\utilisateur\profil.php on line 149
+[28-Feb-2026 01:44:17 UTC] PHP Stack trace:
+[28-Feb-2026 01:44:17 UTC] PHP   1. {main}() C:\wamp64\www\kKABORE_Services\utilisateur\profil.php:0
+[28-Feb-2026 01:44:17 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in C:\wamp64\www\kKABORE_Services\config\functions.php on line 309
+[28-Feb-2026 01:44:17 UTC] PHP Stack trace:
+[28-Feb-2026 01:44:17 UTC] PHP   1. {main}() C:\wamp64\www\kKABORE_Services\utilisateur\profil.php:0
+[28-Feb-2026 01:44:17 UTC] PHP   2. formatDate($date = NULL) C:\wamp64\www\kKABORE_Services\utilisateur\profil.php:149
+[28-Feb-2026 01:44:17 UTC] PHP   3. strtotime($datetime = NULL) C:\wamp64\www\kKABORE_Services\config\functions.php:309
+[28-Feb-2026 01:44:29 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 Erreur de syntaxe près de ''5'' à la ligne 6 in C:\wamp64\www\kKABORE_Services\config\functions.php:110
+Stack trace:
+#0 C:\wamp64\www\kKABORE_Services\config\functions.php(110): PDOStatement->execute(Array)
+#1 C:\wamp64\www\kKABORE_Services\admin\dashboard.php(12): getUserNotifications(3, 5)
+#2 {main}
+  thrown in C:\wamp64\www\kKABORE_Services\config\functions.php on line 110
+[28-Feb-2026 01:50:22 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 Erreur de syntaxe près de ''5'' à la ligne 6 in C:\wamp64\www\kKABORE_Services\config\functions.php:110
+Stack trace:
+#0 C:\wamp64\www\kKABORE_Services\config\functions.php(110): PDOStatement->execute(Array)
+#1 C:\wamp64\www\kKABORE_Services\admin\dashboard.php(12): getUserNotifications(3, 5)
+#2 {main}
+  thrown in C:\wamp64\www\kKABORE_Services\config\functions.php on line 110
+[28-Feb-2026 01:50:23 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 Erreur de syntaxe près de ''5'' à la ligne 6 in C:\wamp64\www\kKABORE_Services\config\functions.php:110
+Stack trace:
+#0 C:\wamp64\www\kKABORE_Services\config\functions.php(110): PDOStatement->execute(Array)
+#1 C:\wamp64\www\kKABORE_Services\admin\dashboard.php(12): getUserNotifications(3, 5)
+#2 {main}
+  thrown in C:\wamp64\www\kKABORE_Services\config\functions.php on line 110
+[28-Feb-2026 01:50:23 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 Erreur de syntaxe près de ''5'' à la ligne 6 in C:\wamp64\www\kKABORE_Services\config\functions.php:110
+Stack trace:
+#0 C:\wamp64\www\kKABORE_Services\config\functions.php(110): PDOStatement->execute(Array)
+#1 C:\wamp64\www\kKABORE_Services\admin\dashboard.php(12): getUserNotifications(3, 5)
+#2 {main}
+  thrown in C:\wamp64\www\kKABORE_Services\config\functions.php on line 110
+[28-Feb-2026 01:50:23 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 Erreur de syntaxe près de ''5'' à la ligne 6 in C:\wamp64\www\kKABORE_Services\config\functions.php:110
+Stack trace:
+#0 C:\wamp64\www\kKABORE_Services\config\functions.php(110): PDOStatement->execute(Array)
+#1 C:\wamp64\www\kKABORE_Services\admin\dashboard.php(12): getUserNotifications(3, 5)
+#2 {main}
+  thrown in C:\wamp64\www\kKABORE_Services\config\functions.php on line 110
+[28-Feb-2026 01:50:24 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 Erreur de syntaxe près de ''5'' à la ligne 6 in C:\wamp64\www\kKABORE_Services\config\functions.php:110
+Stack trace:
+#0 C:\wamp64\www\kKABORE_Services\config\functions.php(110): PDOStatement->execute(Array)
+#1 C:\wamp64\www\kKABORE_Services\admin\dashboard.php(12): getUserNotifications(3, 5)
+#2 {main}
+  thrown in C:\wamp64\www\kKABORE_Services\config\functions.php on line 110
+[28-Feb-2026 01:50:33 UTC] PHP Warning:  Trying to access array offset on false in C:\wamp64\www\kKABORE_Services\utilisateur\profil.php on line 101
+[28-Feb-2026 01:50:33 UTC] PHP Stack trace:
+[28-Feb-2026 01:50:33 UTC] PHP   1. {main}() C:\wamp64\www\kKABORE_Services\utilisateur\profil.php:0
+[28-Feb-2026 01:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\wamp64\www\kKABORE_Services\utilisateur\profil.php on line 101
+[28-Feb-2026 01:50:33 UTC] PHP Stack trace:
+[28-Feb-2026 01:50:33 UTC] PHP   1. {main}() C:\wamp64\www\kKABORE_Services\utilisateur\profil.php:0
+[28-Feb-2026 01:50:33 UTC] PHP   2. htmlspecialchars($string = NULL) C:\wamp64\www\kKABORE_Services\utilisateur\profil.php:101
+[28-Feb-2026 01:50:33 UTC] PHP Warning:  Trying to access array offset on false in C:\wamp64\www\kKABORE_Services\utilisateur\profil.php on line 105
+[28-Feb-2026 01:50:33 UTC] PHP Stack trace:
+[28-Feb-2026 01:50:33 UTC] PHP   1. {main}() C:\wamp64\www\kKABORE_Services\utilisateur\profil.php:0
+[28-Feb-2026 01:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\wamp64\www\kKABORE_Services\utilisateur\profil.php on line 105
+[28-Feb-2026 01:50:33 UTC] PHP Stack trace:
+[28-Feb-2026 01:50:33 UTC] PHP   1. {main}() C:\wamp64\www\kKABORE_Services\utilisateur\profil.php:0
+[28-Feb-2026 01:50:33 UTC] PHP   2. htmlspecialchars($string = NULL) C:\wamp64\www\kKABORE_Services\utilisateur\profil.php:105
+[28-Feb-2026 01:50:33 UTC] PHP Warning:  Trying to access array offset on false in C:\wamp64\www\kKABORE_Services\utilisateur\profil.php on line 141
+[28-Feb-2026 01:50:33 UTC] PHP Stack trace:
+[28-Feb-2026 01:50:33 UTC] PHP   1. {main}() C:\wamp64\www\kKABORE_Services\utilisateur\profil.php:0
+[28-Feb-2026 01:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\wamp64\www\kKABORE_Services\utilisateur\profil.php on line 141
+[28-Feb-2026 01:50:33 UTC] PHP Stack trace:
+[28-Feb-2026 01:50:33 UTC] PHP   1. {main}() C:\wamp64\www\kKABORE_Services\utilisateur\profil.php:0
+[28-Feb-2026 01:50:33 UTC] PHP   2. htmlspecialchars($string = NULL) C:\wamp64\www\kKABORE_Services\utilisateur\profil.php:141
+[28-Feb-2026 01:50:33 UTC] PHP Warning:  Trying to access array offset on false in C:\wamp64\www\kKABORE_Services\utilisateur\profil.php on line 145
+[28-Feb-2026 01:50:33 UTC] PHP Stack trace:
+[28-Feb-2026 01:50:33 UTC] PHP   1. {main}() C:\wamp64\www\kKABORE_Services\utilisateur\profil.php:0
+[28-Feb-2026 01:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\wamp64\www\kKABORE_Services\utilisateur\profil.php on line 145
+[28-Feb-2026 01:50:33 UTC] PHP Stack trace:
+[28-Feb-2026 01:50:33 UTC] PHP   1. {main}() C:\wamp64\www\kKABORE_Services\utilisateur\profil.php:0
+[28-Feb-2026 01:50:33 UTC] PHP   2. htmlspecialchars($string = NULL) C:\wamp64\www\kKABORE_Services\utilisateur\profil.php:145
+[28-Feb-2026 01:50:33 UTC] PHP Warning:  Trying to access array offset on false in C:\wamp64\www\kKABORE_Services\utilisateur\profil.php on line 149
+[28-Feb-2026 01:50:33 UTC] PHP Stack trace:
+[28-Feb-2026 01:50:33 UTC] PHP   1. {main}() C:\wamp64\www\kKABORE_Services\utilisateur\profil.php:0
+[28-Feb-2026 01:50:33 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in C:\wamp64\www\kKABORE_Services\config\functions.php on line 309
+[28-Feb-2026 01:50:33 UTC] PHP Stack trace:
+[28-Feb-2026 01:50:33 UTC] PHP   1. {main}() C:\wamp64\www\kKABORE_Services\utilisateur\profil.php:0
+[28-Feb-2026 01:50:33 UTC] PHP   2. formatDate($date = NULL) C:\wamp64\www\kKABORE_Services\utilisateur\profil.php:149
+[28-Feb-2026 01:50:33 UTC] PHP   3. strtotime($datetime = NULL) C:\wamp64\www\kKABORE_Services\config\functions.php:309
+[28-Feb-2026 01:50:52 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 Erreur de syntaxe près de ''5'' à la ligne 6 in C:\wamp64\www\kKABORE_Services\config\functions.php:110
+Stack trace:
+#0 C:\wamp64\www\kKABORE_Services\config\functions.php(110): PDOStatement->execute(Array)
+#1 C:\wamp64\www\kKABORE_Services\utilisateur\dashboard.php(9): getUserNotifications(3, 5)
+#2 {main}
+  thrown in C:\wamp64\www\kKABORE_Services\config\functions.php on line 110
+[28-Feb-2026 01:52:54 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 Erreur de syntaxe près de ''5'' à la ligne 6 in C:\wamp64\www\kKABORE_Services\config\functions.php:110
+Stack trace:
+#0 C:\wamp64\www\kKABORE_Services\config\functions.php(110): PDOStatement->execute(Array)
+#1 C:\wamp64\www\kKABORE_Services\admin\dashboard.php(12): getUserNotifications(4, 5)
+#2 {main}
+  thrown in C:\wamp64\www\kKABORE_Services\config\functions.php on line 110
+[28-Feb-2026 01:52:57 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 Erreur de syntaxe près de ''5'' à la ligne 6 in C:\wamp64\www\kKABORE_Services\config\functions.php:110
+Stack trace:
+#0 C:\wamp64\www\kKABORE_Services\config\functions.php(110): PDOStatement->execute(Array)
+#1 C:\wamp64\www\kKABORE_Services\admin\dashboard.php(12): getUserNotifications(4, 5)
+#2 {main}
+  thrown in C:\wamp64\www\kKABORE_Services\config\functions.php on line 110
+[28-Feb-2026 08:30:25 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 Erreur de syntaxe près de ''5'' à la ligne 6 in C:\wamp64\www\kKABORE_Services\config\functions.php:110
+Stack trace:
+#0 C:\wamp64\www\kKABORE_Services\config\functions.php(110): PDOStatement->execute(Array)
+#1 C:\wamp64\www\kKABORE_Services\utilisateur\dashboard.php(9): getUserNotifications(4, 5)
+#2 {main}
+  thrown in C:\wamp64\www\kKABORE_Services\config\functions.php on line 110
+[28-Feb-2026 08:32:46 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 Erreur de syntaxe près de ''5'' à la ligne 6 in C:\wamp64\www\kKABORE_Services\config\functions.php:110
+Stack trace:
+#0 C:\wamp64\www\kKABORE_Services\config\functions.php(110): PDOStatement->execute(Array)
+#1 C:\wamp64\www\kKABORE_Services\utilisateur\dashboard.php(9): getUserNotifications(4, 5)
+#2 {main}
+  thrown in C:\wamp64\www\kKABORE_Services\config\functions.php on line 110
+[28-Feb-2026 08:32:54 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 Erreur de syntaxe près de ''5'' à la ligne 6 in C:\wamp64\www\kKABORE_Services\config\functions.php:110
+Stack trace:
+#0 C:\wamp64\www\kKABORE_Services\config\functions.php(110): PDOStatement->execute(Array)
+#1 C:\wamp64\www\kKABORE_Services\utilisateur\dashboard.php(9): getUserNotifications(4, 5)
+#2 {main}
+  thrown in C:\wamp64\www\kKABORE_Services\config\functions.php on line 110
+[28-Feb-2026 08:35:52 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 Erreur de syntaxe près de ''5'' à la ligne 6 in C:\wamp64\www\kKABORE_Services\config\functions.php:110
+Stack trace:
+#0 C:\wamp64\www\kKABORE_Services\config\functions.php(110): PDOStatement->execute(Array)
+#1 C:\wamp64\www\kKABORE_Services\admin\dashboard.php(12): getUserNotifications(4, 5)
+#2 {main}
+  thrown in C:\wamp64\www\kKABORE_Services\config\functions.php on line 110
+[28-Feb-2026 09:17:52 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 Erreur de syntaxe près de ''5'' à la ligne 6 in C:\wamp64\www\kKABORE_Services\config\functions.php:110
+Stack trace:
+#0 C:\wamp64\www\kKABORE_Services\config\functions.php(110): PDOStatement->execute(Array)
+#1 C:\wamp64\www\kKABORE_Services\admin\dashboard.php(12): getUserNotifications(4, 5)
+#2 {main}
+  thrown in C:\wamp64\www\kKABORE_Services\config\functions.php on line 110
+[28-Feb-2026 09:24:48 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 Erreur de syntaxe près de ''5'' à la ligne 6 in C:\wamp64\www\kKABORE_Services\config\functions.php:110
+Stack trace:
+#0 C:\wamp64\www\kKABORE_Services\config\functions.php(110): PDOStatement->execute(Array)
+#1 C:\wamp64\www\kKABORE_Services\admin\dashboard.php(12): getUserNotifications(4, 5)
+#2 {main}
+  thrown in C:\wamp64\www\kKABORE_Services\config\functions.php on line 110
+[28-Feb-2026 09:40:58 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 Erreur de syntaxe près de ''5'' à la ligne 6 in C:\wamp64\www\kKABORE_Services\config\functions.php:110
+Stack trace:
+#0 C:\wamp64\www\kKABORE_Services\config\functions.php(110): PDOStatement->execute(Array)
+#1 C:\wamp64\www\kKABORE_Services\utilisateur\dashboard.php(9): getUserNotifications(7, 5)
+#2 {main}
+  thrown in C:\wamp64\www\kKABORE_Services\config\functions.php on line 110
+[28-Feb-2026 09:42:30 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 Erreur de syntaxe près de ''5'' à la ligne 6 in C:\wamp64\www\kKABORE_Services\config\functions.php:110
+Stack trace:
+#0 C:\wamp64\www\kKABORE_Services\config\functions.php(110): PDOStatement->execute(Array)
+#1 C:\wamp64\www\kKABORE_Services\utilisateur\dashboard.php(9): getUserNotifications(7, 5)
+#2 {main}
+  thrown in C:\wamp64\www\kKABORE_Services\config\functions.php on line 110
+[28-Feb-2026 09:42:36 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 Erreur de syntaxe près de ''5'' à la ligne 6 in C:\wamp64\www\kKABORE_Services\config\functions.php:110
+Stack trace:
+#0 C:\wamp64\www\kKABORE_Services\config\functions.php(110): PDOStatement->execute(Array)
+#1 C:\wamp64\www\kKABORE_Services\utilisateur\dashboard.php(9): getUserNotifications(7, 5)
+#2 {main}
+  thrown in C:\wamp64\www\kKABORE_Services\config\functions.php on line 110
+[28-Feb-2026 09:47:13 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 Erreur de syntaxe près de ''5'' à la ligne 6 in C:\wamp64\www\kKABORE_Services\config\functions.php:110
+Stack trace:
+#0 C:\wamp64\www\kKABORE_Services\config\functions.php(110): PDOStatement->execute(Array)
+#1 C:\wamp64\www\kKABORE_Services\admin\dashboard.php(12): getUserNotifications(3, 5)
+#2 {main}
+  thrown in C:\wamp64\www\kKABORE_Services\config\functions.php on line 110
+[28-Feb-2026 09:47:14 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 Erreur de syntaxe près de ''5'' à la ligne 6 in C:\wamp64\www\kKABORE_Services\config\functions.php:110
+Stack trace:
+#0 C:\wamp64\www\kKABORE_Services\config\functions.php(110): PDOStatement->execute(Array)
+#1 C:\wamp64\www\kKABORE_Services\admin\dashboard.php(12): getUserNotifications(3, 5)
+#2 {main}
+  thrown in C:\wamp64\www\kKABORE_Services\config\functions.php on line 110
+[28-Feb-2026 09:47:16 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 Erreur de syntaxe près de ''5'' à la ligne 6 in C:\wamp64\www\kKABORE_Services\config\functions.php:110
+Stack trace:
+#0 C:\wamp64\www\kKABORE_Services\config\functions.php(110): PDOStatement->execute(Array)
+#1 C:\wamp64\www\kKABORE_Services\admin\dashboard.php(12): getUserNotifications(3, 5)
+#2 {main}
+  thrown in C:\wamp64\www\kKABORE_Services\config\functions.php on line 110
+[28-Feb-2026 09:47:49 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 Erreur de syntaxe près de ''5'' à la ligne 6 in C:\wamp64\www\kKABORE_Services\config\functions.php:110
+Stack trace:
+#0 C:\wamp64\www\kKABORE_Services\config\functions.php(110): PDOStatement->execute(Array)
+#1 C:\wamp64\www\kKABORE_Services\admin\dashboard.php(12): getUserNotifications(10, 5)
+#2 {main}
+  thrown in C:\wamp64\www\kKABORE_Services\config\functions.php on line 110
+[28-Feb-2026 09:47:59 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 Erreur de syntaxe près de ''5'' à la ligne 6 in C:\wamp64\www\kKABORE_Services\config\functions.php:110
+Stack trace:
+#0 C:\wamp64\www\kKABORE_Services\config\functions.php(110): PDOStatement->execute(Array)
+#1 C:\wamp64\www\kKABORE_Services\admin\dashboard.php(12): getUserNotifications(10, 5)
+#2 {main}
+  thrown in C:\wamp64\www\kKABORE_Services\config\functions.php on line 110
+[28-Feb-2026 09:48:00 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 Erreur de syntaxe près de ''5'' à la ligne 6 in C:\wamp64\www\kKABORE_Services\config\functions.php:110
+Stack trace:
+#0 C:\wamp64\www\kKABORE_Services\config\functions.php(110): PDOStatement->execute(Array)
+#1 C:\wamp64\www\kKABORE_Services\admin\dashboard.php(12): getUserNotifications(10, 5)
+#2 {main}
+  thrown in C:\wamp64\www\kKABORE_Services\config\functions.php on line 110
+[28-Feb-2026 09:48:00 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 Erreur de syntaxe près de ''5'' à la ligne 6 in C:\wamp64\www\kKABORE_Services\config\functions.php:110
+Stack trace:
+#0 C:\wamp64\www\kKABORE_Services\config\functions.php(110): PDOStatement->execute(Array)
+#1 C:\wamp64\www\kKABORE_Services\admin\dashboard.php(12): getUserNotifications(10, 5)
+#2 {main}
+  thrown in C:\wamp64\www\kKABORE_Services\config\functions.php on line 110
+[28-Feb-2026 09:49:22 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 Erreur de syntaxe près de ''5'' à la ligne 6 in C:\wamp64\www\kKABORE_Services\config\functions.php:110
+Stack trace:
+#0 C:\wamp64\www\kKABORE_Services\config\functions.php(110): PDOStatement->execute(Array)
+#1 C:\wamp64\www\kKABORE_Services\admin\dashboard.php(12): getUserNotifications(10, 5)
+#2 {main}
+  thrown in C:\wamp64\www\kKABORE_Services\config\functions.php on line 110
+[28-Feb-2026 09:50:43 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 Erreur de syntaxe près de ''5'' à la ligne 6 in C:\wamp64\www\kKABORE_Services\config\functions.php:110
+Stack trace:
+#0 C:\wamp64\www\kKABORE_Services\config\functions.php(110): PDOStatement->execute(Array)
+#1 C:\wamp64\www\kKABORE_Services\admin\dashboard.php(12): getUserNotifications(10, 5)
+#2 {main}
+  thrown in C:\wamp64\www\kKABORE_Services\config\functions.php on line 110
+[28-Feb-2026 09:53:17 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 Erreur de syntaxe près de ''5'' à la ligne 6 in C:\wamp64\www\kKABORE_Services\config\functions.php:110
+Stack trace:
+#0 C:\wamp64\www\kKABORE_Services\config\functions.php(110): PDOStatement->execute(Array)
+#1 C:\wamp64\www\kKABORE_Services\admin\dashboard.php(12): getUserNotifications(10, 5)
+#2 {main}
+  thrown in C:\wamp64\www\kKABORE_Services\config\functions.php on line 110
